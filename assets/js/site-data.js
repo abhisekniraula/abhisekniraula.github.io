@@ -15,7 +15,7 @@ window.SITE_DATA = {
     "secondaryEmail": "nabhisek02@gmail.com",
     "address": "Athens, GA, USA",
     "tagline": "Poultry diseases, immunology, gut health, parasitology, and microbiome bioinformatics",
-    "summary": "I am a PhD student and Graduate Research Assistant in the Department of Poultry Science at the University of Georgia. My research focuses on poultry enteric diseases, host–pathogen interactions, immunology, intestinal health, organoid models, and microbiome bioinformatics, with emphasis on histomoniasis, coccidiosis, and necrotic enteritis.",
+    "summary": "I am a PhD student and Graduate Research Assistant in the Department of Poultry Science at the University of Georgia. My research focuses on poultry enteric diseases, host-pathogen interactions, immunology, intestinal health, organoid models, and microbiome bioinformatics, with emphasis on histomoniasis, coccidiosis, and necrotic enteritis.",
     "heroImage": "assets/img/histomonas-hero.webp",
     "heroImageAlt": "AI-generated illustration (Google Gemini) of a Histomonas meleagridis cell with its single flagellum",
     "rotatingFocus": ["histomoniasis", "cecal organoids", "coccidiosis", "necrotic enteritis", "the poultry microbiome"],
@@ -117,16 +117,16 @@ window.SITE_DATA = {
       "degree": "PhD in Poultry Science (Immunology and Health)",
       "institution": "University of Georgia",
       "location": "Athens, GA, USA",
-      "dates": "Jan. 2025–Present",
+      "dates": "Jan. 2025 - Present",
       "advisor": "Dr. Rami A. Dalloul",
        "advisorUrl": "https://poultry.caes.uga.edu/people/faculty/rami-dalloul.html",
-      "details": "Current doctoral training focuses on poultry immunology, gut health, host–pathogen interactions, histomoniasis, organoid models, and microbiome bioinformatics."
+      "details": "Current doctoral training focuses on poultry immunology, gut health, host-pathogen interactions, histomoniasis, organoid models, and microbiome bioinformatics."
     },
     {
       "degree": "MS in Poultry Science (Immunology and Health)",
       "institution": "University of Georgia",
       "location": "Athens, GA, USA",
-      "dates": "Aug. 2022 – Dec. 2024",
+      "dates": "Aug. 2022 - Dec. 2024",
       "advisor": "Dr. Rami A. Dalloul",
        "advisorUrl": "https://poultry.caes.uga.edu/people/faculty/rami-dalloul.html",
       "details": "Thesis: Differential response of divergent genetic lines of chickens to mixed Eimeria infection."
@@ -135,7 +135,7 @@ window.SITE_DATA = {
       "degree": "Bachelor of Veterinary Science and Animal Husbandry (equivalent to DVM)",
       "institution": "Agriculture and Forestry University",
       "location": "Nepal",
-      "dates": "Dec. 2014 – Oct. 2020",
+      "dates": "Dec. 2014 - Oct. 2020",
       "advisor": "",
       "details": "Thesis: Knowledge, attitude, and practices (KAP) pertaining to zoonotic diseases among smallholder livestock owners of the Tulsipur region in Nepal."
     }
@@ -146,7 +146,7 @@ window.SITE_DATA = {
       "title": "Graduate Research Assistant",
       "organization": "Avian Immunobiology Lab, Department of Poultry Science, University of Georgia",
       "location": "Athens, GA, USA",
-      "dates": "Aug. 2022 – Present",
+      "dates": "Aug. 2022 - Present",
       "summary": "Plans and conducts in vivo and in vitro poultry disease experiments and performs microbiome, molecular, and statistical analyses.",
       "bullets": [
         "Planned and conducted in vivo and in vitro experiments.",
@@ -163,7 +163,7 @@ window.SITE_DATA = {
     {
       "title": "Cecal organoids offer a reliable laboratory model to evaluate alternative chemotherapeutic compounds against Histomonas meleagridis",
       "agency": "US Poultry & Egg Association",
-      "years": "2026–2029",
+      "years": "2026-2029",
       "investigators": "Dalloul, R. A.; Niraula, A.; Fuller, A. L.",
       "role": "Co-investigator / project contributor",
       "theme": "Organoid model • Histomoniasis"
@@ -183,7 +183,7 @@ window.SITE_DATA = {
       "title": "Cecal organoid model for Histomonas meleagridis research",
       "status": "Funded / Active",
       "theme": "Histomoniasis",
-      "year": "2026–2029",
+      "year": "2026-2029",
       "image": "",
       "imageAlt": "Cecal organoid and Histomonas meleagridis co-culture project image",
       "summary": "Developing and applying cecal organoids as a laboratory model to investigate host epithelial responses and evaluate alternative chemotherapeutic compounds during Histomonas meleagridis infection.",
@@ -198,7 +198,7 @@ window.SITE_DATA = {
       "title": "Turkey histomoniasis lateral-transmission models",
       "status": "Active manuscript work",
       "theme": "Histomoniasis",
-      "year": "2023–Present",
+      "year": "2023 - Present",
       "image": "",
       "imageAlt": "Turkey histomoniasis lateral transmission model image",
       "summary": "Evaluating performance, pathology, microbiome responses, and candidate alternative strategies in turkey poults exposed to Histomonas meleagridis through lateral-transmission models.",
@@ -214,7 +214,7 @@ window.SITE_DATA = {
       "title": "Necrotic enteritis: host immune response, pathology, and microbiome",
       "status": "In preparation",
       "theme": "Microbiome",
-      "year": "2024–2026",
+      "year": "2024-2026",
       "image": "",
       "imageAlt": "Necrotic enteritis microbiome project image",
       "summary": "Analyzing ileal and cecal microbiota during necrotic enteritis challenge to evaluate how dietary alternatives and microbial shifts support gut health in broiler chickens.",
@@ -229,7 +229,7 @@ window.SITE_DATA = {
       "title": "Coccidiosis: Chicken performance, pathology, Host genetics and coccidial resistance",
       "status": "Published",
       "theme": "Host genetics",
-      "year": "2022–2025",
+      "year": "2022-2025",
       "image": "",
       "imageAlt": "Chicken host genetics and disease resistance project image",
       "summary": "Investigating how MHC-B and alloantigen systems A, D, E, and I contribute to resistance traits during coccidiosis challenge in chickens.",
@@ -244,7 +244,7 @@ window.SITE_DATA = {
       "title": "Wildlife parasitology and zoonotic disease awareness",
       "status": "Completed",
       "theme": "Parasitology",
-      "year": "Sept. 2020–Dec. 2020",
+      "year": "Sept. 2020 - Dec. 2020",
       "image": "",
       "imageAlt": "Wildlife parasitology and zoonotic disease project image",
       "summary": "Building on veterinary training and early research on zoonotic disease knowledge and gastrointestinal parasite burden to connect poultry, wildlife, and public health questions.",
@@ -380,7 +380,7 @@ window.SITE_DATA = {
         "journal": "Pakistan Veterinary Journal",
         "year": "2024",
         "volume": "44(1)",
-        "pages": "9–17",
+        "pages": "9-17",
         "doi": "10.29261/pakvetj/2024.139",
         "url": "https://doi.org/10.29261/pakvetj/2024.139",
         "type": "Review article",
@@ -399,7 +399,7 @@ window.SITE_DATA = {
         "journal": "The Indian Veterinary Journal",
         "year": "2022",
         "volume": "99(11)",
-        "pages": "26–32",
+        "pages": "26-32",
         "doi": "",
         "url": "https://ivj.org.in/journal-article-viewer/4f3b4ae3-3a63-40fd-951b-c418a75d1714/",
         "type": "Review article",
@@ -418,7 +418,7 @@ window.SITE_DATA = {
         "journal": "Journal of Healthcare in Developing Countries",
         "year": "2021",
         "volume": "1",
-        "pages": "41–46",
+        "pages": "41-46",
         "doi": "10.26480/jhcdc.03.2021.41.46",
         "url": "https://doi.org/10.26480/jhcdc.03.2021.41.46",
         "type": "Research article",
@@ -511,7 +511,7 @@ window.SITE_DATA = {
     "authors": "Niraula, A.; Fenster, D. A.; Ribeiro, G. C.; Dastjerdi, P. Z.; Fuller, A. L.; Dalloul, R. A.",
     "event": "Poultry Science Association Annual Meeting",
     "location": "Toronto, Canada",
-    "date": "Jul. 10–13, 2026",
+    "date": "Jul. 10-13, 2026",
     "year": "2026",
     "type": "Oral Presentation",
     "status": "Presented",
@@ -527,7 +527,7 @@ window.SITE_DATA = {
     "authors": "Ribeiro, G. C.; Fenster, D. A.; Dong, B.; Niraula, A.; Dastjerdi, P. Z.; Tavares, M. N.; Dalloul, R. A.",
     "event": "Poultry Science Association Annual Meeting",
     "location": "Toronto, Canada",
-    "date": "Jul. 10–13, 2026",
+    "date": "Jul. 10-13, 2026",
     "year": "2026",
     "type": "Oral Presentation",
     "status": "Presented",
@@ -543,7 +543,7 @@ window.SITE_DATA = {
     "authors": "Niraula, A.; Fenster, D. A.; Rhodes, R.; Dastjerdi, P. Z.; Ribeiro, G. C.; Dalloul, R. A.",
     "event": "International Poultry Scientific Forum",
     "location": "Atlanta, GA, USA",
-    "date": "Jan. 26–27, 2026",
+    "date": "Jan. 26-27, 2026",
     "year": "2026",
     "type": "Poster Presentation",
     "status": "Presented",
@@ -559,7 +559,7 @@ window.SITE_DATA = {
     "authors": "Rhodes, R.; Niraula, A.; Fenster, D. A.; Dastjerdi, P. Z.; Ribeiro, G. C.; Dalloul, R. A.",
     "event": "International Poultry Scientific Forum",
     "location": "Atlanta, GA, USA",
-    "date": "Jan. 26–27, 2026",
+    "date": "Jan. 26-27, 2026",
     "year": "2026",
     "type": "Poster Presentation",
     "status": "Presented",
@@ -575,7 +575,7 @@ window.SITE_DATA = {
     "authors": "Ribeiro, G. C.; Fenster, D. A.; Dong, B.; Niraula, A.; Dastjerdi, P. Z.; Rodriguez, M. A.; Dalloul, R. A.",
     "event": "International Poultry Scientific Forum",
     "location": "Atlanta, GA, USA",
-    "date": "Jan. 26–27, 2026",
+    "date": "Jan. 26-27, 2026",
     "year": "2026",
     "type": "Oral Presentation",
     "status": "Presented",
@@ -591,7 +591,7 @@ window.SITE_DATA = {
     "authors": "Niraula, A.; Blue, C. E. C.; Suarez, M. G.; Nacer-Khodja, E.; Dalloul, R. A.",
     "event": "American Association of Avian Pathologists Annual Meeting",
     "location": "Portland, OR, USA",
-    "date": "Jul. 29–31, 2025",
+    "date": "Jul. 29-31, 2025",
     "year": "2025",
     "type": "Poster Presentation",
     "status": "Presented",
@@ -607,7 +607,7 @@ window.SITE_DATA = {
     "authors": "Dalloul, R. A.; Niraula, A.",
     "event": "Poultry Science Association Annual Meeting",
     "location": "Raleigh, NC, USA",
-    "date": "Jul. 14–17, 2025",
+    "date": "Jul. 14-17, 2025",
     "year": "2025",
     "type": "Symposium Presentation",
     "status": "Presented",
@@ -623,7 +623,7 @@ window.SITE_DATA = {
     "authors": "Niraula, A.; Blue, C. E. C.; Wagner, A. L.; Médina, B.; Girard, I.; Dalloul, R. A.",
     "event": "Poultry Science Association Annual Meeting",
     "location": "Raleigh, NC, USA",
-    "date": "Jul. 14–17, 2025",
+    "date": "Jul. 14-17, 2025",
     "year": "2025",
     "type": "Oral Presentation",
     "status": "Presented",
@@ -639,7 +639,7 @@ window.SITE_DATA = {
     "authors": "Niraula, A.; Fenster, D. A.; Blue, C. E. C.; Wagner, A. L.; Médina, B.; Girard, I.; Fuller, A. L.; Dalloul, R. A.",
     "event": "Poultry Science Association Annual Meeting",
     "location": "Raleigh, NC, USA",
-    "date": "Jul. 14–17, 2025",
+    "date": "Jul. 14-17, 2025",
     "year": "2025",
     "type": "Poster Presentation",
     "status": "Presented",
@@ -655,7 +655,7 @@ window.SITE_DATA = {
     "authors": "Ribeiro, G. C.; Niraula, A.; Calik, A.; Blue, C. E. C.; Wagner, A. L.; Médina, B.; Girard, I.; Dalloul, R. A.",
     "event": "Poultry Science Association Annual Meeting",
     "location": "Raleigh, NC, USA",
-    "date": "Jul. 14–17, 2025",
+    "date": "Jul. 14-17, 2025",
     "year": "2025",
     "type": "Poster Presentation",
     "status": "Presented",
@@ -687,7 +687,7 @@ window.SITE_DATA = {
     "authors": "Niraula, A.; Taylor Jr., R. L.; Fulton, J. E.; Wolc, A.; Dalloul, R. A.",
     "event": "International Poultry Scientific Forum",
     "location": "Atlanta, GA, USA",
-    "date": "Jan. 27–28, 2025",
+    "date": "Jan. 27-28, 2025",
     "year": "2025",
     "type": "Oral Presentation",
     "status": "Presented",
@@ -703,7 +703,7 @@ window.SITE_DATA = {
     "authors": "Niraula, A.; Calik, A.; Perrin, G.; Blue, C. E. C.; Dalloul, R. A.",
     "event": "Poultry Science Association Annual Meeting",
     "location": "Louisville, KY, USA",
-    "date": "Jul. 15–19, 2024",
+    "date": "Jul. 15-19, 2024",
     "year": "2024",
     "type": "Poster Presentation",
     "status": "Presented",
@@ -719,7 +719,7 @@ window.SITE_DATA = {
     "authors": "Niraula, A.; Taylor Jr., R. L.; Fulton, J. E.; Dalloul, R. A.",
     "event": "International Poultry Scientific Forum",
     "location": "Atlanta, GA, USA",
-    "date": "Jan. 29–30, 2024",
+    "date": "Jan. 29-30, 2024",
     "year": "2024",
     "type": "Oral Presentation",
     "status": "Presented",
@@ -735,7 +735,7 @@ window.SITE_DATA = {
     "authors": "Niraula, A.; Fenster, D. A.; Wagner, A. L.; Médina, B.; Girard, I.; Fuller, A. L.; Dalloul, R. A.",
     "event": "Poultry Science Association Annual Meeting",
     "location": "Philadelphia, PA, USA",
-    "date": "Jul. 10–13, 2023",
+    "date": "Jul. 10-13, 2023",
     "year": "2023",
     "type": "Oral Presentation",
     "status": "Presented",
@@ -751,7 +751,7 @@ window.SITE_DATA = {
     "authors": "Niraula, A.; Blue, C. E. C.; Fenster, D. A.; Emami, N. K.; Dalloul, R. A.",
     "event": "International Poultry Scientific Forum",
     "location": "Atlanta, GA, USA",
-    "date": "Jan. 23–24, 2023",
+    "date": "Jan. 23-24, 2023",
     "year": "2023",
     "type": "Poster Presentation",
     "status": "Presented",
@@ -851,7 +851,7 @@ window.SITE_DATA = {
   "professionalActivities": [
     {
       "title": "Peer Review",
-      "details": "Poultry Science (Elsevier) – 3 reviews; Frontiers in Immunology – 1 review."
+      "details": "Poultry Science (Elsevier): 3 reviews; Frontiers in Immunology: 1 review."
     },
     {
       "title": "Poster Judge",
@@ -867,11 +867,11 @@ window.SITE_DATA = {
     },
     {
       "title": "Event Coordinator",
-      "details": "Nepalese Student Association at the University of Georgia (2023–2024)."
+      "details": "Nepalese Student Association at the University of Georgia (2023-2024)."
     },
     {
       "title": "Treasurer",
-      "details": "Climates Nepal (2015–2016)."
+      "details": "Climates Nepal (2015-2016)."
     }
   ],
 
@@ -882,7 +882,7 @@ window.SITE_DATA = {
     },
     {
       "title": "Rising Scholar and Emerging Scholar mentoring",
-      "details": "Mentored an undergraduate student and a high school student through the Rising Scholar and Emerging Scholar programs at the University of Georgia (June–July 2024)."
+      "details": "Mentored an undergraduate student and a high school student through the Rising Scholar and Emerging Scholar programs at the University of Georgia (June-July 2024)."
     }
   ],
 
@@ -937,7 +937,7 @@ window.SITE_DATA = {
     {
       "title": "Poster and oral presentation snapshots",
       "category": "Presentations",
-      "year": "2025–2026",
+      "year": "2025-2026",
       "source": "Personal media",
       "url": "presentations.html",
       "image": "",

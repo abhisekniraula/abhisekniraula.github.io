@@ -161,7 +161,7 @@
       ["title", `{${p.title}}`], ["author", authors.join(" and ")],
       ["journal", p.journal], ["year", p.year],
       ["volume", m ? m[1] : vol], ["number", m ? m[2] : ""],
-      ["pages", String(p.pages || "").replace(/[–—]/g, "--")], ["doi", p.doi], ["url", p.url],
+      ["pages", String(p.pages || "").replace(/[\u2013\u2014]/g, "--")], ["doi", p.doi], ["url", p.url],
       ["note", p._status && p._status !== "published" ? (p.target || p.status) : ""],
     ].filter(([, v]) => v);
     const type = p.journal ? "article" : "unpublished";
@@ -720,7 +720,7 @@
       const pub = all.filter((p) => p._status === "published");
       const journals = new Set(pub.map((p) => p.journal)).size;
       const years = pub.map((p) => +p.year).filter(Boolean);
-      stats.innerHTML = [[pub.length, "peer-reviewed"], [all.filter(isFirst).length, "first-author"], [journals, "journals"], [all.length - pub.length, "in the pipeline"], [years.length ? `${Math.min(...years)}–${String(Math.max(...years)).slice(2)}` : "", "active years"]]
+      stats.innerHTML = [[pub.length, "peer-reviewed"], [all.filter(isFirst).length, "first-author"], [journals, "journals"], [all.length - pub.length, "in the pipeline"], [years.length ? `${Math.min(...years)}-${String(Math.max(...years)).slice(2)}` : "", "active years"]]
         .map(([n, l]) => `<div class="mini-stat"><b>${n}</b><span>${l}</span></div>`).join("");
     }
     const sch = $("#scholar-link"), sc = (DATA.links || []).find((l) => /scholar/i.test(l.label));
