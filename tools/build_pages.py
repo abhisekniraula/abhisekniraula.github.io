@@ -52,7 +52,7 @@ ICON = {
 }
 
 DESC = {
-    "home": "Abhisek Niraula — PhD student in Poultry Science at the University of Georgia studying host–pathogen interactions in the avian gut: histomoniasis, coccidiosis, necrotic enteritis, cecal organoids and microbiome bioinformatics.",
+    "home": "Abhisek Niraula — PhD student in Poultry Science at the University of Georgia studying host-pathogen interactions in the avian gut: histomoniasis, coccidiosis, necrotic enteritis, cecal organoids and microbiome bioinformatics.",
     "research": "Research projects by Abhisek Niraula: cecal organoid models for Histomonas meleagridis, turkey histomoniasis transmission models, necrotic enteritis microbiome, and host genetics of coccidiosis resistance.",
     "publications": "Peer-reviewed publications, submitted and in-preparation manuscripts by Abhisek Niraula, with citations and BibTeX.",
     "presentations": "Conference talks and posters by Abhisek Niraula at PSA, IPSF and AAAP meetings.",
@@ -209,7 +209,7 @@ BODIES["home"] = """
       <div class="container hero-grid">
         <div>
           <p class="kicker reveal" data-profile="title">PhD Student · Graduate Research Assistant</p>
-          <h1 class="h-display reveal" style="--d:80ms" id="hero-headline">Host–pathogen biology of the <span class="grad-text">avian gut</span></h1>
+          <h1 class="h-display reveal" style="--d:80ms" id="hero-headline">Host-pathogen biology of the <span class="grad-text">avian gut</span></h1>
           <p class="hero-focus reveal" style="--d:160ms">Currently working on&nbsp;<span class="hero-rotator" id="hero-rotator"><span class="on">histomoniasis</span></span></p>
           <p class="lead reveal" style="--d:220ms" data-profile="summary"></p>
           <div class="hero-cta reveal" style="--d:280ms">
